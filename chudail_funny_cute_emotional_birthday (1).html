@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Chudail 💗</title>
+<style>
+:root{--pink:#ff8fbd;--cream:#fff5ed;--plum:#44234e;--lav:#d9b8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff3f8;color:var(--plum);font-family:Georgia,serif;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 10% 10%,#ffe0ed,transparent 35%),radial-gradient(circle at 90% 80%,#e8d9ff,transparent 38%),#fff7f3}
+main{max-width:760px;margin:auto;padding:22px 16px 60px}
+.top{display:flex;justify-content:center;gap:8px;align-items:center;font:700 11px Arial;letter-spacing:3px;color:#b45b8a;text-transform:uppercase;margin:14px 0 24px}
+.hero{text-align:center;padding:20px 8px 28px}
+.pill{display:inline-block;padding:8px 14px;border-radius:99px;background:#fff;border:1px solid #ffd0e2;color:#b34c83;font:12px Arial}
+h1{font-size:clamp(42px,10vw,76px);line-height:.98;margin:18px 0 12px;color:#8e3e75;text-shadow:3px 4px 0 #ffd6e8}
+h1 span{color:#d65b94}
+.lead{font:16px/1.7 Arial;max-width:510px;margin:0 auto;color:#77566e}
+.card{background:#ffffffd9;border:1px solid #ffe0eb;border-radius:26px;padding:22px;margin:18px 0;box-shadow:0 14px 35px #a44e7714}
+.center{text-align:center}
+.bigemoji{font-size:76px;display:inline-block;animation:wobble 2.2s ease-in-out infinite}
+@keyframes wobble{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(5deg) translateY(-8px)}}
+h2{font-size:26px;color:#a3477b;margin:6px 0 12px}
+p{font:15px/1.75 Arial;color:#765a70}
+button{border:0;border-radius:999px;padding:14px 22px;background:linear-gradient(100deg,#ff8fbd,#d5a5ff);color:#fff;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 8px 18px #d86eaa35;margin:8px 4px}
+button.alt{background:#fff;color:#a3477b;border:1px solid #f5c4dc;box-shadow:none}
+.hidden{display:none!important}
+.envelope{font-size:68px;cursor:pointer;display:inline-block;transition:transform .3s}
+.envelope:hover{transform:scale(1.08) rotate(-4deg)}
+.letter{background:#fff8fb;border:1px dashed #e8a4c5;border-radius:18px;padding:18px;text-align:left;margin-top:14px}
+.letter p{font-family:Georgia,serif;font-size:16px;color:#70445f}
+.badge{font:11px Arial;letter-spacing:2px;text-transform:uppercase;color:#bd6591}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.memory{border-radius:18px;background:linear-gradient(145deg,#ffe0ec,#eee0ff);min-height:120px;display:grid;place-items:center;font-size:40px;overflow:hidden}
+.memory img{width:100%;height:170px;object-fit:cover}
+label.upload{display:block;background:#fff7fb;border:1px solid #f4cde0;border-radius:14px;padding:12px;margin:9px 0;font:13px Arial;color:#895575}
+input[type=file]{display:block;margin-top:8px;max-width:100%;font:12px Arial}
+video{width:100%;border-radius:18px;margin-top:12px}
+.quote{font-size:20px;line-height:1.5;color:#974a79}
+.footer{text-align:center;font:12px Arial;color:#ad7c9b;margin:30px 0}
+#toast{font:13px Arial;color:#a3477b;min-height:18px}
+.confetti{position:fixed;top:-20px;z-index:10;pointer-events:none;animation:drop linear forwards}
+@keyframes drop{to{transform:translateY(110vh) rotate(650deg);opacity:.2}}
+@media(max-width:430px){.card{padding:18px}.grid{gap:8px}.memory img{height:140px}}
+</style>
+</head>
+<body><div class="bg"></div>
+<main>
+<div class="top">✦ a tiny website for a big personality ✦</div>
+<section class="hero">
+<div class="pill">WARNING: EXTRA DRAMA AHEAD 😂💗</div>
+<h1>Happy Birthday,<br><span>Chudail!</span> 👻</h1>
+<p class="lead">Aaj duniya ki sabse cute troublemaker ka special day hai. Thodi si nautanki, dher saari hasi aur bahut saara pyaar! 🌷</p>
+</section>
+<section class="card center">
+<div class="bigemoji">🎂</div>
+<h2>Mission: Make Chudail Smile</h2>
+<p>Birthday queen, tumhare liye ek chhota sa surprise chhupaya hai. Ready ho? (No cheating! 😜)</p>
+<button id="surpriseBtn">Open my surprise 🎁</button>
+<div id="surprise" class="hidden">
+<h2>Surpriseeeee! 🎉</h2>
+<p class="quote">Tum annoying ho… par meri favourite annoying person ho! 😂💞</p>
+<div style="font-size:34px">🧁 🌸 💖 🎈 ✨</div>
+</div>
+<div id="toast"></div>
+</section>
+<section class="card center">
+<div class="badge">a letter for you</div>
+<h2>Ek chhoti si chitthi 💌</h2>
+<div class="envelope" id="envelope" role="button" aria-label="Open the letter">💌</div>
+<p>Envelope par tap karo… andar kuch special hai.</p>
+<div class="letter hidden" id="letter">
+<p><b>Dear Chudail,</b></p>
+<p>Hamesha aise hi hasti rehna, apni cute si nautanki karti rehna aur sabke din ko thoda brighter banati rehna. Kabhi-kabhi tum bahut tang karti ho… lekin tumhari jagah koi nahi le sakta. 💗</p>
+<p>May this year bring you lovely surprises, new memories and countless reasons to smile.</p>
+<p style="text-align:right"><b>Lots of birthday wishes! 🌷</b></p>
+</div>
+</section>
+<section class="card">
+<div class="center"><div class="badge">little memory corner</div><h2>Photo wali masti 📸</h2><p>Apni favourite photos select karo. Woh is page par hi dikhengi.</p></div>
+<label class="upload">Add photos<input id="photos" type="file" accept="image/*" multiple></label>
+<div id="gallery" class="grid">
+<div class="memory">🌷</div><div class="memory">🦋</div><div class="memory">💗</div><div class="memory">✨</div>
+</div>
+<label class="upload">Add a birthday video<input id="videoFile" type="file" accept="video/*"></label>
+<video id="video" class="hidden" controls playsinline></video>
+</section>
+<section class="card center">
+<div class="bigemoji" style="font-size:58px">🥹💗</div>
+<h2>One last thing…</h2>
+<p class="quote">Jokes apart, you are precious. I hope life gives you the same happiness that you bring to the people around you.</p>
+<p><b>Stay silly. Stay wonderful. Happy Birthday, Chudail! 🎀</b></p>
+<button class="alt" id="again">One more confetti! 🎊</button>
+</section>
+<div class="footer">Made with smiles, memories & birthday magic ✨</div>
+</main>
+<script>
+function confetti(){
+ const symbols=['💗','✨','🌸','🎉','🎈','⭐'];
+ for(let i=0;i<42;i++){
+  const e=document.createElement('span');e.className='confetti';e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  e.style.left=Math.random()*100+'vw';e.style.animationDuration=(2.8+Math.random()*3)+'s';e.style.fontSize=(14+Math.random()*17)+'px';
+  document.body.appendChild(e);setTimeout(()=>e.remove(),6200);
+ }
+}
+document.getElementById('surpriseBtn').addEventListener('click',()=>{
+ document.getElementById('surprise').classList.remove('hidden');document.getElementById('toast').textContent='You just unlocked birthday happiness! 💗';confetti();
+});
+document.getElementById('envelope').addEventListener('click',()=>{
+ document.getElementById('letter').classList.toggle('hidden');document.getElementById('envelope').textContent=document.getElementById('letter').classList.contains('hidden')?'💌':'💖';confetti();
+});
+document.getElementById('again').addEventListener('click',confetti);
+document.getElementById('photos').addEventListener('change',e=>{
+ const g=document.getElementById('gallery');g.innerHTML='';
+ [...e.target.files].forEach(f=>{const u=URL.createObjectURL(f),im=document.createElement('img');im.src=u;const d=document.createElement('div');d.className='memory';d.appendChild(im);g.appendChild(d)});
+});
+document.getElementById('videoFile').addEventListener('change',e=>{
+ const f=e.target.files[0];if(!f)return;const v=document.getElementById('video');v.src=URL.createObjectURL(f);v.classList.remove('hidden');
+});
+</script>
+</body></html>
